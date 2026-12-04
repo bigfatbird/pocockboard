@@ -4,9 +4,11 @@ A local-first kanban board and issue tracker for projects that don't have a remo
 
 ## Why
 
-Plenty of projects start without Jira, GitHub Issues, or any other hosted project software. PocockBoard fills that gap: a local installable frontend where you can capture, triage, and move tickets on a kanban board, so AI-assisted development workflows (such as the Matt Pocock skills) always have a set of issues to work against.
+Plenty of projects start without Jira, GitHub Issues, or any other hosted project software. PocockBoard is intended to fill that gap with a local installable frontend for capturing, triaging, and moving tickets on a kanban board, so AI-assisted development workflows (such as the Matt Pocock skills) can have a set of issues to work against.
 
-## What it does
+## Planned features
+
+The frontend is not implemented yet. The intended features are:
 
 - **Kanban first** — tickets live on a board and can be moved between columns as work progresses.
 - **Editable tickets** — create, edit, and update tickets directly in the frontend.
